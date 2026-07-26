@@ -1,0 +1,35 @@
+/* Soluzione qui */
+
+
+/* Tablet portrait */
+/* 600px e oltre */
+@media screen and (min-width: 768px) {
+
+    #topbar {
+        justify-content: flex-start;
+    }
+
+    .quick-notes {
+        display: grid;
+        grid-template-columns: 1fr;
+        grid-template-rows: 1fr;
+        align-self: center;
+        justify-content: center;
+
+    }
+
+    .quick-notes ul {
+        display: grid;
+        grid-template-columns: 1fr 1fr 1fr;
+        grid-template-rows: 1fr 1fr;
+        align-self: center;
+        justify-content: center;
+    }
+
+    .social-networks button {
+        width: 150px;
+
+    }
+
+
+}
