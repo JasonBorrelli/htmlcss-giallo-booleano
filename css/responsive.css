@@ -40,4 +40,42 @@
         }
     }
 
-}
+    @media (min-width:1200px) {
+        #topbar {
+            height: 45px;
+        }
+
+        #logo {
+            font-size: 2.3em;
+        }
+
+        .recipe-card {
+            display: grid;
+            grid-template-columns: 2fr 1fr;
+            align-self: start;
+            justify-content: start;
+        }
+
+        .recipe-info {
+            display: grid;
+            grid-template-columns: 1fr;
+            align-self: start;
+            justify-content: start;
+        }
+
+        .quick-notes ul {
+            display: grid;
+            grid-template-columns: 1fr;
+            align-self: start;
+            justify-self: start;
+
+        }
+
+        @media (max-width:1400px) {
+            .clearfix img {
+                float: left;
+                width: 40%;
+                margin-right: 20px;
+                margin-bottom: 10px;
+            }
+        }
