@@ -31,6 +31,10 @@
 
     }
 
+    .recipe-origin {
+        display: inline-block;
+    }
+
     @media (max-width:992px) {
         .clearfix img {
             float: left;
@@ -43,6 +47,10 @@
     @media (min-width:1200px) {
         #topbar {
             height: 45px;
+        }
+
+        .recipe-origin {
+            display: inline-block;
         }
 
         #logo {
@@ -87,7 +95,7 @@
         }
     }
 
-    @media (max-width:1400px) {
+    @media (max-width:1920px) {
         .clearfix img {
             float: left;
             width: 40%;
